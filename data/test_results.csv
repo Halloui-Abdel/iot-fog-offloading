@@ -1,0 +1,2 @@
+task_id,execution_location,latency,energy
+1,local,1.0,0.001
