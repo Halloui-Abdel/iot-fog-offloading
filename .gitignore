@@ -1,0 +1,13 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Pytest
+.pytest_cache/
+
+# Local databases and outputs
+data/*.db
+data/*.csv
+
+# VS Code
+.vscode/
